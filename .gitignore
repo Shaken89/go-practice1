@@ -1,0 +1,8 @@
+# Go build files 
+# Binaries
+*.exe
+*.dll
+*.out
+
+# Go cache
+/go.sum
